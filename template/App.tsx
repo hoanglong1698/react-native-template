@@ -7,8 +7,8 @@ import { KeyboardProvider } from 'react-native-keyboard-controller';
 import { ModalProvider } from 'react-native-modalfy';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ThemesVariant } from './src/constants';
-import { modalStack } from './src/navigation';
 import AppNavigation from './src/navigation/AppNavigation';
+import { modalStack } from './src/navigation/modal/modal-stack';
 import { queryClient } from './src/services/query-client';
 import { useAppPreferences, useAuthStore } from './src/stores';
 
