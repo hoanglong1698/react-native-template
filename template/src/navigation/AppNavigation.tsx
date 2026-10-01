@@ -1,6 +1,7 @@
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React from 'react';
+import { Platform } from 'react-native';
 import BootSplash from 'react-native-bootsplash';
 import { LoginScreen } from '@/screens';
 import { NavStackParams, ScreenName } from './AppNavigation.types';
@@ -11,7 +12,9 @@ const Stack = createNativeStackNavigator<NavStackParams>();
 
 const AppNavigation = () => {
   const onReady = () => {
-    BootSplash.hide({ fade: true });
+    if (Platform.OS !== 'web') {
+      BootSplash.hide({ fade: true });
+    }
   };
 
   return (

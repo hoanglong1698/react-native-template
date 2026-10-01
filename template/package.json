@@ -2,14 +2,16 @@
   "name": "ProjectName",
   "version": "0.0.1",
   "private": true,
+  "main": "index.js",
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "lint": "eslint .",
-    "start": "react-native start",
+    "start": "expo start",
     "test": "jest"
   },
   "dependencies": {
+    "@expo/metro-runtime": "^57.0.16",
     "@gorhom/bottom-sheet": "^5",
     "@hookform/resolvers": "^5.9.1",
     "@react-native-clipboard/clipboard": "^1.16.3",
@@ -21,8 +23,10 @@
     "axios": "^1.18.1",
     "dayjs": "^1.11.21",
     "expo": "^57.0.26",
+    "expo-font": "^57.0.4",
     "i18next": "^26.3.6",
     "react": "19.2.3",
+    "react-dom": "19.2.3",
     "react-hook-form": "^7.86.0",
     "react-i18next": "^17.0.10",
     "react-native": "0.86.3",
@@ -39,6 +43,7 @@
     "react-native-sensitive-info": "^6.1.5",
     "react-native-share": "^12.3.1",
     "react-native-tab-view": "^4.3.2",
+    "react-native-web": "^0.21.3",
     "react-native-worklets": "^0.10.2",
     "zod": "3.25.76",
     "zustand": "^5.0.14"

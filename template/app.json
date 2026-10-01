@@ -1,4 +1,11 @@
 {
   "name": "ProjectName",
-  "displayName": "ProjectName"
+  "displayName": "ProjectName",
+  "expo": {
+    "name": "ProjectName",
+    "slug": "ProjectName",
+    "web": {
+      "bundler": "metro"
+    }
+  }
 }
